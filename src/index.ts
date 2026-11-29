@@ -214,7 +214,7 @@ server.registerTool(
       "Returns insider transactions parsed from SEC Form 4 filings for companies given as tickers, CIK numbers, or exact company names, for insiders given as CIKs or EDGAR names, or for the newest Form 4 filings across all companies. One row per transaction with insider name and role, transaction date and code (P purchase, S sale, A grant, M exercise, and others), shares, price, value in US dollars, shares owned after, and links to the filing on sec.gov, plus a free summary row per source. Filter by transaction code, minimum value, filing date, and derivative trades.",
     annotations: {
       title: "Get SEC Form 4 insider trades",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,

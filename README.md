@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs SEC Form 4 Insider Trades actor on Apify. Insid
 
 Takes tickers, CIK numbers, company names, or insiders and returns every insider transaction their SEC Form 4 filings report, newest filing first, or reads the newest Form 4 filings across all companies. Filters by transaction code, minimum value, and filing date.
 
+New on 2026-12-11: every row also carries `shares_owned_before` and `pct_of_holdings_traded`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start

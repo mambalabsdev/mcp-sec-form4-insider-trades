@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs SEC Form 4 Insider Trades actor on Apify. Insider trades as rows.
 
+![SEC Form 4 Insider Trades output sample](docs/screenshots/sec-form4-insider-trades.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
